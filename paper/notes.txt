@@ -1,0 +1,4 @@
+CSAS Paper Notes:
+- Graph-based vulnerability modeling
+- Temporal extension planned
+- Baseline comparison: CodeQL, Snyk, ML

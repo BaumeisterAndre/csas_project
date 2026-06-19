@@ -1,0 +1,16 @@
+[
+  {
+    "name": "repo-A",
+    "coupling": 0.8,
+    "complexity": 0.6,
+    "exposure": 0.7,
+    "vulnerable": 1
+  },
+  {
+    "name": "repo-B",
+    "coupling": 0.2,
+    "complexity": 0.3,
+    "exposure": 0.1,
+    "vulnerable": 0
+  }
+]
